@@ -1,1 +1,1 @@
-# movie-streaming-app
+# A movie streaming app. 
